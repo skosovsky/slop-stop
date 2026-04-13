@@ -54,7 +54,8 @@ slop-stop/
 
 ## Автор
 
-[Sergey Kosovsky](https://github.com/skosovsky/prompty)
+[Sergey Kosovsky](https://github.com/skosovsky/slop-stop)
+[Подписывайся на меня в TG](https://t.me/unmutify)
 
 ## Лицензия
 
